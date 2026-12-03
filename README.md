@@ -28,6 +28,7 @@ subclass:    Applied ML Engineer
 guild:       NYU Tandon · MS Computer Science (2026-2028)
 spawn_point: New Delhi  →  New York City
 main_quest:  Summer 2027 ML / CV internship
+rig:         ASUS ROG Strix G15 · RTX 3080   # trains models by day, renders frames by night
 stats:
   vision:        ██████████  10
   research:      ████████░░   8
@@ -39,7 +40,7 @@ stats:
 
 <table>
   <tr>
-    <td width="30%"><b>🚚 Intangles</b><br/><sub>Applied ML Engineer<br/>Sep 2025 – Mar 2026</sub></td>
+    <td width="30%"><b>⚔️ Intangles</b><br/><sub>Applied ML Engineer<br/>Sep 2025 – Mar 2026</sub></td>
     <td>Time-series pipeline on GPS voltage packets to predict battery failures and detect unauthorized vehicle use. Automated vehicle onboarding by connecting Jira APIs to internal fleet platforms.</td>
   </tr>
   <tr>
@@ -91,17 +92,18 @@ stats:
 ## 📈 Player stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=WhiteTiger-y&show_icons=true&hide_border=true&theme=radical&bg_color=0d0221&title_color=00f0ff&icon_color=f72585&text_color=e0e0ff&custom_title=Player%20Stats" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=WhiteTiger-y&layout=compact&hide_border=true&theme=radical&bg_color=0d0221&title_color=00f0ff&text_color=e0e0ff&custom_title=Most%20Used%20Weapons" alt="Top languages" />
+  <img src="./profile-summary-card-output/radical/0-profile-details.svg" width="95%" alt="Profile details and contributions" />
+</p>
+<p align="center">
+  <img src="./profile-summary-card-output/radical/3-stats.svg" height="180" alt="Player stats" />
+  <img src="./profile-summary-card-output/radical/2-most-commit-language.svg" height="180" alt="Most used weapons" />
+</p>
+<p align="center">
+  <img src="./profile-summary-card-output/radical/4-productive-time.svg" height="180" alt="When I play (commit times)" />
+  <img src="./profile-summary-card-output/radical/1-repos-per-language.svg" height="180" alt="Repos per language" />
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=WhiteTiger-y&hide_border=true&background=0d0221&ring=f72585&fire=00f0ff&currStreakLabel=00f0ff&sideLabels=e0e0ff&dates=9d8fbf&currStreakNum=e0e0ff&sideNums=e0e0ff&stroke=3a0ca3" alt="Combo streak" />
-</p>
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=WhiteTiger-y&theme=radical&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" alt="Trophies" />
-</p>
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=WhiteTiger-y&bg_color=0d0221&color=e0e0ff&line=f72585&point=00f0ff&area=true&area_color=3a0ca3&hide_border=true&custom_title=XP%20Gained" width="95%" alt="Contribution graph" />
 </p>
 
 ## 🐍 Boss fight: the contribution snake
