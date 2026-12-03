@@ -28,7 +28,6 @@ subclass:    Applied ML Engineer
 guild:       NYU Tandon · MS Computer Science (2026-2028)
 spawn_point: New Delhi  →  New York City
 main_quest:  Summer 2027 ML / CV internship
-rig:         ASUS ROG Strix G15 · RTX 3080   # trains models by day, renders frames by night
 stats:
   vision:        ██████████  10
   research:      ████████░░   8
