@@ -12,9 +12,16 @@ jobs:
   cards:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+
       - uses: vn7n24fzkq/github-profile-summary-cards@release
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # The card tool runs inside a container as a different user, so git refuses
+          # to touch the checked-out folder ("dubious ownership", exit 128). This allows it.
+          GIT_CONFIG_COUNT: "1"
+          GIT_CONFIG_KEY_0: safe.directory
+          GIT_CONFIG_VALUE_0: "*"
         with:
           USERNAME: ${{ github.repository_owner }}
           BRANCH_NAME: main
