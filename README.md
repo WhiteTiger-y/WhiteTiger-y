@@ -39,7 +39,7 @@ stats:
 
 <table>
   <tr>
-    <td width="30%"><b>⚔️ Intangles</b><br/><sub>Applied ML Engineer<br/>Sep 2025 – Mar 2026</sub></td>
+    <td width="30%"><b>🚚 Intangles</b><br/><sub>Applied ML Engineer<br/>Sep 2025 – Mar 2026</sub></td>
     <td>Time-series pipeline on GPS voltage packets to predict battery failures and detect unauthorized vehicle use. Automated vehicle onboarding by connecting Jira APIs to internal fleet platforms.</td>
   </tr>
   <tr>
