@@ -1,12 +1,12 @@
 <!-- Header wave -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Yashas%20Mittal&fontSize=52&fontColor=e0f7fa&fontAlignY=36&desc=Computer%20Vision%20%C2%B7%20Probabilistic%20ML%20%C2%B7%20MS%20CS%20%40%20NYU&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Yashas Mittal" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Yashas%20Mittal&fontSize=52&fontColor=e0f7fa&fontAlignY=36&desc=Aspiring%20Computer%20Vision%20Researcher%20%C2%B7%20MS%20CS%20%40%20NYU&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Yashas Mittal" />
 </p>
 
 <!-- Typing animation -->
 <p align="center">
   <a href="https://github.com/WhiteTiger-y">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=4DD0E1&center=true&vCenter=true&width=640&lines=MS+Computer+Science+%40+NYU+Tandon;Computer+vision+%2B+probabilistic+ML;Shipped+ML+for+fleets%2C+satellites+and+healthcare;Seeking+Summer+2027+ML%2FCV+internships" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=4DD0E1&center=true&vCenter=true&width=640&lines=MS+Computer+Science+%40+NYU+Tandon;Aspiring+computer+vision+researcher;Shipped+ML+for+fleets%2C+satellites+and+healthcare;Seeking+Summer+2027+ML%2FCV+internships" alt="Typing intro" />
   </a>
 </p>
 
@@ -23,12 +23,12 @@
 
 ## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="26" alt="" /> About me
 
-I'm an MS Computer Science student at **NYU Tandon** (2026–2028) working on **computer vision** and **probabilistic machine learning**. I like taking models from a notebook to something people actually use: time-series anomaly detection for commercial truck fleets, satellite-image segmentation for a Government of India institute, and healthcare ML for TB patient care.
+I'm an MS Computer Science student at **NYU Tandon** (2026–2028) and an **aspiring computer vision researcher**. I like taking models from a notebook to something people actually use: time-series anomaly detection for commercial truck fleets, satellite-image segmentation for a Government of India institute, and healthcare ML for TB patient care.
 
 ```python
 yashas = {
     "studying":   "MS Computer Science @ NYU Tandon (2026-2028)",
-    "focus":      ["computer vision", "probabilistic ML", "applied AI"],
+    "aspiring":   "computer vision researcher",
     "published":  "First author, ICMLSC 2026 (Springer)",
     "based_in":   "New York City",
     "looking_for":"Summer 2027 ML / CV internships",
